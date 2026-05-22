@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de prácticas – Salta</title>
+    <!-- TP4 - Altamirano Agustin-->
+</head>
+<body>
+
+    <!-- ===================== NAVEGACIÓN ===================== -->
+    <header>
+        <nav>
+            <ul style="list-style-type: none">
+                <li><a href="#institucion">Institución</a></li>
+                <li><a href="#plan-estudios">Plan de estudios</a></li>
+                <li><a href="#multimedia">Multimedia</a></li>
+                <li><a href="#registro">Registro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===================== SECCIÓN: INSTITUCIÓN ===================== -->
+        <section id="institucion">
+
+            <h1>Portal de Prácticas Profesionalizantes para Analistas de Sistemas</h1>
+            <h2>Instituto Superior del Milagro N° 8207 – Salta</h2>
+            <h3>Ministerio de Educación de la Provincia de Salta</h3>
+
+            <p>
+                Bienvenidos al portal oficial de prácticas profesionalizantes. Este espacio está destinado
+                a los estudiantes de la carrera de <strong>Análisis de Sistemas</strong>, quienes podrán
+                registrarse, consultar el plan de estudios y acceder a recursos multimedia de apoyo.
+            </p>
+
+            <p>
+                El <em>Análisis de Sistemas</em> es una disciplina fundamental en el desarrollo de
+                soluciones tecnológicas. Implica el estudio y diseño de sistemas de información que
+                satisfagan las necesidades de una organización.
+            </p>
+
+            <p>
+                Entre los conceptos centrales de la carrera se destacan:
+                <strong>el modelado de procesos</strong>, la <em>gestión de requisitos</em>
+                y el uso de <strong>metodologías ágiles</strong> para el desarrollo de software.
+                Estos pilares permiten a los futuros analistas afrontar proyectos reales con
+                criterio profesional.
+            </p>
+
+            <!-- Lista de descripción: tecnologías -->
+            <h3>Tecnologías y lenguajes del plan de estudios</h3>
+            <dl>
+                <dt>HTML5</dt>
+                <dd>
+                    Lenguaje de marcado estándar para la creación de páginas y aplicaciones web.
+                    Define la estructura semántica del contenido.
+                </dd>
+
+                <dt>Python</dt>
+                <dd>
+                    Lenguaje de programación de alto nivel, multipropósito, muy utilizado en
+                    análisis de datos, inteligencia artificial y desarrollo backend.
+                </dd>
+
+                <dt>SQL</dt>
+                <dd>
+                    Lenguaje de consulta estructurado para gestionar y manipular bases de datos
+                    relacionales. Esencial en cualquier sistema de información.
+                </dd>
+            </dl>
+
+        </section>
+
+        <hr>
+
+        <!-- ===================== SECCIÓN: PLAN DE ESTUDIOS ===================== -->
+        <section id="plan-estudios">
+
+            <h2>Plan de Estudios</h2>
+
+            <!-- Tabla semántica -->
+            <table border="1">
+                <caption>Materias del Semestre – Análisis de Sistemas 2026</caption>
+                <thead>
+                    <tr>
+                        <th>Materia</th>
+                        <th>Profesor/a</th>
+                        <th>Carga Horaria</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Análisis de Sistemas I</td>
+                        <td>Lic. María González</td>
+                        <td>4 hs semanales</td>
+                    </tr>
+                    <tr>
+                        <td>Bases de Datos</td>
+                        <td>Ing. Carlos Pérez</td>
+                        <td>3 hs semanales</td>
+                    </tr>
+                    <tr>
+                        <td>Programación Web</td>
+                        <td>Prof. Laura Díaz</td>
+                        <td>4 hs semanales</td>
+                    </tr>
+                    <tr>
+                        <td>Redes y Comunicaciones</td>
+                        <td>Ing. Roberto Sal</td>
+                        <td>3 hs semanales</td>
+                    </tr>
+                    <tr>
+                        <td>Inglés Técnico</td>
+                        <td>Prof. Ana Torres</td>
+                        <td>2 hs semanales</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Lista ordenada invertida -->
+            <h3>Pasos para inscribirse a las prácticas</h3>
+            <ol reversed>
+                <li>Presentar la documentación firmada en la secretaría del instituto.</li>
+                <li>Completar el formulario de registro en este portal.</li>
+                <li>Obtener el aval del tutor académico asignado.</li>
+                <li>Seleccionar la empresa u organismo donde realizará la práctica.</li>
+                <li>Verificar que cumple con el 75% de asistencia y las materias correlativas aprobadas.</li>
+            </ol>
+
+        </section>
+
+        <hr>
+
+        <!-- ===================== SECCIÓN: MULTIMEDIA ===================== -->
+        <section id="multimedia">
+
+            <h2>Multimedia</h2>
+
+            <!-- Imagen local -->
+            <h3>Logotipo institucional</h3>
+            <img
+                src="logo_instituto.png"
+                alt="Logotipo del Instituto Superior del Milagro N° 8207"
+                width="200"
+                height="200"
+                loading="lazy"
+            >
+
+            <!-- Video local -->
+            <h3>Video institucional</h3>
+            <video
+                controls
+                muted
+                poster="portada_video.jpg"
+                width="640"
+                height="360"
+            >
+                <source src="video_institucional.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de video HTML5.
+            </video>
+
+            <!-- Audio -->
+            <h3>Audio informativo</h3>
+            <audio controls preload="none">
+                <source src="audio_bienvenida.mp3" type="audio/mpeg">
+                Tu navegador no soporta la reproducción de audio HTML5.
+            </audio>
+
+            <!-- Mapa interactivo de Google Maps -->
+            <h3>Ubicación del instituto</h3>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.123456789!2d-65.4117!3d-24.7859!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x941bc57f22d6d4f5%3A0xabc123!2sInstituto%20Superior%20del%20Milagro%2C%20Salta!5e0!3m2!1ses!2sar!4v1234567890"
+                width="600"
+                height="450"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa de ubicación del Instituto Superior del Milagro, Salta"
+            ></iframe>
+
+        </section>
+
+        <hr>
+
+        <!-- ===================== SECCIÓN: REGISTRO ===================== -->
+        <section id="registro">
+
+            <h2>Registro de Prácticas Profesionalizantes</h2>
+
+            <form action="#" method="POST">
+
+                <!-- Nombre -->
+                <div>
+                    <label for="nombre">Nombre:</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        required
+                        placeholder="Ingrese su nombre"
+                    >
+                </div>
+
+                <!-- Apellido -->
+                <div>
+                    <label for="apellido">Apellido:</label>
+                    <input
+                        type="text"
+                        id="apellido"
+                        name="apellido"
+                        required
+                        placeholder="Ingrese su apellido"
+                    >
+                </div>
+
+                <!-- DNI -->
+                <div>
+                    <label for="dni">DNI:</label>
+                    <input
+                        type="number"
+                        id="dni"
+                        name="dni"
+                        maxlength="8"
+                        placeholder="Ingrese su DNI (sin puntos)"
+                        min="1000000"
+                        max="99999999"
+                    >
+                </div>
+
+                <!-- Correo electrónico -->
+                <div>
+                    <label for="email">Correo electrónico:</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="ejemplo@correo.com"
+                    >
+                </div>
+
+                <!-- Turno (select) -->
+                <div>
+                    <label for="turno">Turno:</label>
+                    <select id="turno" name="turno">
+                        <option value="" disabled selected>Seleccione un turno</option>
+                        <option value="manana">Mañana</option>
+                        <option value="tarde">Tarde</option>
+                        <option value="noche">Noche</option>
+                    </select>
+                </div>
+
+                <!-- Sede (radio buttons) -->
+                <fieldset>
+                    <legend>Sede:</legend>
+
+                    <input type="radio" id="sede-centro" name="sede" value="centro">
+                    <label for="sede-centro">Centro</label>
+
+                    <input type="radio" id="sede-norte" name="sede" value="norte">
+                    <label for="sede-norte">Norte</label>
+
+                    <input type="radio" id="sede-sur" name="sede" value="sur">
+                    <label for="sede-sur">Sur</label>
+                </fieldset>
+
+                <!-- Tecnologías de interés (checkboxes) -->
+                <fieldset>
+                    <legend>Tecnologías de interés:</legend>
+
+                    <input type="checkbox" id="tech-html" name="tecnologias" value="html" checked>
+                    <label for="tech-html">HTML5 / CSS3</label>
+
+                    <input type="checkbox" id="tech-python" name="tecnologias" value="python">
+                    <label for="tech-python">Python</label>
+
+                    <input type="checkbox" id="tech-sql" name="tecnologias" value="sql">
+                    <label for="tech-sql">SQL / Bases de Datos</label>
+
+                    <input type="checkbox" id="tech-java" name="tecnologias" value="java">
+                    <label for="tech-java">Java</label>
+                </fieldset>
+
+                <!-- Comentarios -->
+                <div>
+                    <label for="comentarios">Comentarios adicionales:</label><br>
+                    <textarea
+                        id="comentarios"
+                        name="comentarios"
+                        rows="5"
+                        cols="50"
+                        placeholder="Escriba aquí cualquier comentario o consulta..."
+                    ></textarea>
+                </div>
+
+                <!-- Botón de envío -->
+                <div>
+                    <button type="submit">Enviar registro</button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- ===================== PIE DE PÁGINA ===================== -->
+    <footer>
+        <p>
+            &copy; 2026 – Instituto Superior del Milagro N° 8207 |
+            Ministerio de Educación de Salta |
+            Todos los derechos reservados.
+        </p>
+    </footer>
+
+</body>
+</html>
